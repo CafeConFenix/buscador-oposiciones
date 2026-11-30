@@ -7,7 +7,7 @@
 "https://blog.opositatest.com/test-auxiliar-administrativo-estado": true,
 "https://boc.cantabria.es": false,
 "https://bocyl.jcyl.es": true,
-"https://bon.navarra.es": true,
+"https://bon.navarra.es": false,
 "https://ceice.gva.es": true,
 "https://docm.castillalamancha.es": true,
 "https://doe.juntaex.es": true,
