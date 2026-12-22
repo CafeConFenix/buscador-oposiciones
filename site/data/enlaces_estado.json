@@ -46,7 +46,7 @@
 "https://sede.asturias.es/bopa": false,
 "https://sede.comunidad.madrid/oferta-empleo": false,
 "https://sede.gva.es": true,
-"https://web.gencat.cat": false,
+"https://web.gencat.cat": true,
 "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2022/IngresoGC2022/INGRESO_GC_2022_1A.PDF": true,
 "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2022/IngresoGC2022/RESOLUCION-DGGC-CON-ANEXO-MODIFICA-TEMARIO-PRUEBAS-ECG-GC.pdf": true,
 "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2026/Procesos_Selectivos_2026/INGRESO-GC-2026-TIPO-A.pdf": true,
